@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..900;1,300..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+
+/* Print Specific Rules */
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+    font-size: 11px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  /* Hide all dashboard/web UI elements */
+  .no-print,
+  nav,
+  aside,
+  button,
+  header,
+  .web-editor,
+  .tabs-navigation {
+    display: none !important;
+  }
+
+  /* Make sure our printable elements take full size */
+  .print-area {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    max-width: 100% !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Keep table borders nice and dark, avoiding grey washout */
+  table, th, td {
+    border-color: #333333 !important;
+  }
+
+  /* Prevent page break inside cards and table rows */
+  tr, .print-card {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+}

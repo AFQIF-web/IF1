@@ -1,0 +1,6 @@
+{
+  "name": "Plano de Ensino IFMS",
+  "description": "Plataforma SaaS para elaboração inteligente de Planos de Ensino para disciplinas de Gestão no IFMS Campus Aquidauana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
